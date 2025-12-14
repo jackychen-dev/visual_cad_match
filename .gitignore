@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data artifacts
+data/subassemblies/*
+!data/subassemblies/.gitkeep
+
+# Local Excel database copy (keep placeholder tracked if you want)
+data/metadata.local.xlsx
+
+# Streamlit
+.streamlit/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+
